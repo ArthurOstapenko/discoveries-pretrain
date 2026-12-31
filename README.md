@@ -14,3 +14,7 @@ A collection of self-contained architectural, probabilistic, and weight-space me
 | 06 | Entropy-Gated Top-K Competitive Logit Refiner | `EG-CLR` | Softmax rank-bottleneck breakout with exact `LSE` conservation | [06_top_k_competitive_logit_refiner.md](06_top_k_competitive_logit_refiner.md) |
 | 07 | Causal Bidirectional Parity Reranker | `CBPR` | Two-step forward-backward consistency reranking over `Top-K` | [07_causal_bidirectional_parity_reranker.md](07_causal_bidirectional_parity_reranker.md) |
 | 08 | Manifold-Aware Subsystem Merging & Morphological Tail Shrinkage | `MASM-MTS` | Geometry-preserving checkpoint merging & zero-FLOP head denoising | [08_manifold_aware_checkpoint_merging_and_morph_shrinkage.md](08_manifold_aware_checkpoint_merging_and_morph_shrinkage.md) |
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
