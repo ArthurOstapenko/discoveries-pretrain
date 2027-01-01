@@ -1,5 +1,6 @@
 # Hierarchical Document-Frequency Calibrated Memory Fusion (`HDCM-Fusion`)
 
+**Author:** Arthur Ostapenko (@ArthurOstapenko)  
 **Category:** Post-Training Corpus Memory Indexing & Probabilistic Fusion  
 **Compatibility:** Zero full retraining; CPU-built exact count indexes + lightweight post-hoc calibration gate (`~35K` params)  
 **Compute & Parameter Cost:** `0.00 PF` for CPU index builds; `~0.08 PF` for post-hoc gate & HMM calibration  

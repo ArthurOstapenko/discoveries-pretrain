@@ -1,5 +1,6 @@
 # Entropy-Gated Top-K Competitive Logit Refiner (`EG-CLR`)
 
+**Author:** Arthur Ostapenko (@ArthurOstapenko)  
 **Category:** Post-Training Output Layer — Softmax Bottleneck Breakout & Unified Branch Arbitration  
 **Compatibility:** Zero full retraining; operates strictly on top of frozen `W_head`, `W_tok`, `MorphEmbed`, and deterministic tokenizer LUTs (zero new vocabulary embeddings!)  
 **Compute & Parameter Cost:** `~180K–220K` learnable parameters (`~0.30 PF` calibration FLOPs; `< 2.5%` FP32 eval latency, executed only on ~40–50% ambiguous tokens)  

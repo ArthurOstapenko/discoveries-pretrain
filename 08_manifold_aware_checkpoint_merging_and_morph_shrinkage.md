@@ -1,5 +1,6 @@
 # Manifold-Aware Subsystem Merging & Morphological Tail Shrinkage (`MASM-MTS`)
 
+**Author:** Arthur Ostapenko (@ArthurOstapenko)  
 **Category:** Post-Training Weight-Space Optimization — Checkpoint Fusion & Head Denoising  
 **Compatibility:** Zero full retraining; zero additional inference parameters; **`0.00 PF` extra eval FLOPs** (`~0.08–0.12 PF` forward-only validation search)  
 **Compute & Parameter Cost:** `+0` model parameters, `0.00 PF` training steps, `0.00 PF` eval overhead  

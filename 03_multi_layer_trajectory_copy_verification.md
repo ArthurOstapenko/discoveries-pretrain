@@ -1,5 +1,6 @@
 # Multi-Layer Trajectory Copy Verification (`MLTC-Verify`)
 
+**Author:** Arthur Ostapenko (@ArthurOstapenko)  
 **Category:** Post-Training Representation Analysis — Frozen-Backbone Copy & Suffix Verification  
 **Compatibility:** Zero full retraining; directly taps the already-computed hidden states $(h^{(0)}, \dots, h^{(L)})$ of any frozen $L$-layer Transformer  
 **Compute & Parameter Cost:** `+17.2K` learnable parameters (`~0.10 PF` calibration FLOPs on cached features; `< 1%` FP32 eval latency)  

@@ -1,5 +1,6 @@
 # Oracle-Guided Retrieval Disambiguation (`OGRD`)
 
+**Author:** Arthur Ostapenko (@ArthurOstapenko)  
 **Category:** Post-Training Inference & Calibration — Retrieval / Copy Disambiguation  
 **Compatibility:** Zero full retraining; drop-in over any frozen autoregressive LM with neural copy/suffix branches and/or external corpus phrase/n-gram indexes  
 **Compute & Parameter Cost:** ~20K–30K learnable scalar/projection parameters (`~0.02–0.05 PF` calibration FLOPs; `< 1.5%` FP32 inference overhead)  

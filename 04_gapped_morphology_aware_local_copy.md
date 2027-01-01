@@ -1,5 +1,6 @@
 # Gapped & Boilerplate-Filtered Morphological Copy (`GBMC`)
 
+**Author:** Arthur Ostapenko (@ArthurOstapenko)  
 **Category:** Post-Training In-Context Copying — Indel-Tolerant & Morphology-Aware Retrieval  
 **Compatibility:** Zero full retraining; operates strictly on `input_ids`, deterministic tokenizer LUTs (`canon`, `stem4`), and lightweight calibration parameters (`~35K` params)  
 **Compute & Parameter Cost:** `~35K` learnable parameters (`~0.08 PF` calibration FLOPs; `< 2%` FP32 eval latency)  

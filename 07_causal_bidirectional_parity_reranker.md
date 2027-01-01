@@ -1,5 +1,6 @@
 # Causal Bidirectional Parity Reranker (`CBPR`)
 
+**Author:** Arthur Ostapenko (@ArthurOstapenko)  
 **Category:** Post-Training Output Refinement — Two-Step Forward-Backward Consistency Scoring  
 **Compatibility:** Zero full retraining; attaches on top of frozen `(h_{t-2}, h_{t-1}, W_head, W_tok)` and evaluates strictly over the causal `Top-32` candidate set  
 **Compute & Parameter Cost:** `~250K` learnable parameters (`~0.35 PF` calibration FLOPs; zero $O(V^2)$ sums, `< 2%` FP32 eval overhead)  

@@ -1,5 +1,6 @@
 # Dual-Timescale Closed-Loop Document Adapter (`DT-CLDA`)
 
+**Author:** Arthur Ostapenko (@ArthurOstapenko)  
 **Category:** Post-Training Test-Time Sequence Adaptation — Closed-Loop Fast-Weight Readout  
 **Compatibility:** Zero full retraining; attaches strictly on top of frozen backbone representations `(x_final, h_mid)` and observed past tokens `ids_{<t}`  
 **Compute & Parameter Cost:** `~250K–350K` learnable parameters (`~0.35 PF` calibration FLOPs on cached features; `O(T)` chunkwise FP32 inference, `< 2%` eval latency)  
